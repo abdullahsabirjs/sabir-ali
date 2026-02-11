@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabir Ali Sley Works</title>
+<style>
+    /* Google Fonts */
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+    /* General Styles */
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: 'Roboto', Arial, Helvetica, sans-serif;
+        background: #f4f4f4;
+        color: #333;
+        scroll-behavior: smooth;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    /* Header */
+    header {
+        background: linear-gradient(135deg, #0077cc, #00aaff);
+        color: #fff;
+        text-align: center;
+        padding: 50px 20px;
+        position: relative;
+        overflow: hidden;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    header h1 {
+        font-size: 2.8rem;
+        margin-bottom: 15px;
+    }
+
+    header p {
+        font-size: 1.3rem;
+        font-weight: 500;
+    }
+
+    /* Navbar */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #005fa3;
+        padding: 12px 20px;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .navbar .logo {
+        font-size: 1.6rem;
+        font-weight: bold;
+        color: #fff;
+        letter-spacing: 1px;
+    }
+
+    .navbar ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+    }
+
+    .navbar ul li a {
+        color: white;
+        font-weight: 600;
+        padding: 8px 15px;
+        border-radius: 5px;
+        transition: 0.3s;
+    }
+
+    .navbar ul li a:hover {
+        background: #004080;
+        transform: scale(1.1);
+    }
+
+    /* Hamburger menu */
+    .hamburger {
+        display: none;
+        flex-direction: column;
+        cursor: pointer;
+        gap: 5px;
+    }
+
+    .hamburger div {
+        width: 25px;
+        height: 3px;
+        background-color: white;
+    }
+
+    /* Sections */
+    section {
+        padding: 60px 20px;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 2rem;
+        color: #0077cc;
+        position: relative;
+        animation: fadeInUp 1.2s ease-in-out;
+    }
+
+    h2::after {
+        content: '';
+        width: 60px;
+        height: 3px;
+        background: #0077cc;
+        display: block;
+        margin: 10px auto 0;
+        border-radius: 3px;
+    }
+
+    /* About Section */
+    .about {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .about img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        transition: transform 0.5s ease, box-shadow 0.5s ease;
+        object-fit: cover;
+    }
+
+    .about img:hover {
+        transform: scale(1.08) rotate(1deg);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    }
+
+    .about-text {
+        max-width: 600px;
+        animation: fadeInRight 1s ease forwards;
+    }
+
+    .about-text h3 {
+        color: #005fa3;
+        margin-bottom: 12px;
+    }
+
+    /* Workers / Products Section */
+    .workers {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 25px;
+    }
+
+    .worker-card {
+        background-color: #fff;
+        border-radius: 15px;
+        padding: 25px;
+        text-align: center;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        transition: transform 0.5s, box-shadow 0.5s, background 0.3s, color 0.3s;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 1.1rem;
+        animation: fadeInUp 1s ease forwards;
+    }
+
+    .worker-card:hover {
+        transform: translateY(-10px) scale(1.05);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        color: #fff;
+        background: linear-gradient(135deg, #0077cc, #00aaff);
+    }
+
+    /* Contact Section */
+    .contact {
+        text-align: center;
+        font-size: 1.1rem;
+        animation: fadeIn 1s ease forwards;
+    }
+
+    .contact p {
+        margin: 12px 0;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #0077cc;
+        color: white;
+        text-align: center;
+        padding: 25px;
+        margin-top: 20px;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(30px);}
+        to { opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0;}
+        to { opacity: 1;}
+    }
+
+    @keyframes fadeInRight {
+        from { opacity: 0; transform: translateX(30px);}
+        to { opacity: 1; transform: translateX(0);}
+    }
+
+    /* Responsive */
+    @media(max-width: 768px){
+        .about {
+            flex-direction: column;
+        }
+
+        .navbar ul {
+            display: none;
+            flex-direction: column;
+            width: 100%;
+            background-color: #005fa3;
+            position: absolute;
+            top: 60px;
+            left: 0;
+            padding: 20px 0;
+        }
+
+        .navbar ul.active {
+            display: flex;
+        }
+
+        .hamburger {
+            display: flex;
+        }
+    }
+</style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sabir Ali Sley Works</h1>
+        <p>Since 1992 - Quality Sley Works</p>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">SAWS</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#workers">Service</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome</h2>
+        <p style="text-align:center;">Providing high-quality Sley Works. Expert craftsmanship and professional service.</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+
+        <div class="about">
+            <img src="./assest/B612_20251114_063959_737.jpg" alt="Sabir Ali">
+            <div class="about-text">
+                <h3>Sabir Ali</h3>
+                <p>Sabir Ali, the owner, has over 30 years of experience in wooden Sley Works. Every project is completed with utmost quality and dedication.</p>
+            </div>
+        </div>
+
+        <div class="about" style="margin-top:30px;">
+            <img src="./assest/empty.png" alt="Muhammad Yasir">
+            <div class="about-text">
+                <h3>Muhammad Yasir</h3>
+                <p>Muhammad Yasir, our skilled worker, specializes in Sley Works, delivering excellent results with dedication and craftsmanship.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workers / Products Section -->
+    <section id="workers">
+        <h2>Our Services</h2>
+        <div class="workers">
+            <div class="worker-card">New Abra</div>
+            <div class="worker-card">New Phatak</div>
+            <div class="worker-card">Phatak Repair</div>
+            <div class="worker-card">New Hathah with Iron</div>
+            <div class="worker-card">New Hathah Wood Only</div>
+            <div class="worker-card">Hathah Repair</div>
+            <div class="worker-card">Phata with Paint</div>
+            <div class="worker-card">Aluminum Frame Repair</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact">
+            <p>Address: Industrial Area Sector 6B, Qaim Khani Street</p>
+            <p>Phone: 0345 8879676</p>
+            <p>Email: muhammadabdullah.ai98@gmail.com</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Sabir Ali Sley Works. All Rights Reserved.
+    </footer>
+
+    <!-- JS for Hamburger Menu -->
+    <script>
+        function toggleMenu(){
+            const menu = document.querySelector('.navbar ul');
+            menu.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
